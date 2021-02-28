@@ -1,4 +1,2 @@
-` Torikiri is sd `
-Scorlling...
-Crwal....
-19
+[Imgur](https://i.imgur.com/RtZlCyB.png)
+
